@@ -11,3 +11,19 @@
 - The **Staging Area** acts as a temporary holding area to review changes before committing.
 - `git commit` moves staged changes into the **Local Repository (Repo)** and creates a snapshot.
 - `git push` uploads commits from the **Local Repository** to **GitHub (Remote Repository)**.
+
+```
+Working Directory  
+	|  
+	| git add  
+	v  
+Staging Area  
+	|  
+	| git commit  
+	v  
+Local Repository  
+	|  
+	| git push  
+	v  
+GitHub (Remote Repository)
+```
